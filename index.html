@@ -3,24 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Para mi amor ❤️</title>
+    <title>Nuestros Recuerdos 💚</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="card" id="quizCard">
-        <div class="heart-icon" id="icon">💖</div>
-        <h1 id="questionTitle">¿Lista para responder unas preguntas? 🙈</h1>
-        <p id="questionText" class="message">Responde con la verdad...</p>
-        
-        <div id="optionsContainer" class="options">
-            <button class="btn" onclick="nextQuestion(1)">¡Estoy lista! ✨</button>
-        </div>
 
-        <div id="finalMessage" class="hidden">
-            <h2>¡Sabía que responderías así! 🥰</h2>
-            <p>Eres la persona más especial del mundo. Gracias por sacarme siempre una sonrisa. ¡Te amo muchísimo! ❤️✨</p>
-        </div>
+    <!-- Tarjeta del Juego / Preguntas -->
+    <div class="card" id="quizCard">
+        <div class="level-tag" id="levelTag">NIVEL 1</div>
+        <div class="heart-icon">💚</div>
+        <h1 id="questionTitle">¿Cargando pregunta...?</h1>
+        <div id="optionsContainer" class="options"></div>
+        <p id="errorMsg" class="error-msg hidden">¡Ese no fue! Intenta de nuevo 🙈</p>
     </div>
+
+    <!-- Tarjeta de Recuerdo Desbloqueado -->
+    <div class="card hidden" id="rewardCard">
+        <div class="badge" id="rewardBadge">Recuerdo desbloqueado</div>
+        <div class="surprise-icon" id="rewardIcon">🎁</div>
+        <h2 id="rewardTitle">Sorpresa</h2>
+        <p class="message" id="rewardMsg">"Mensaje de amor"</p>
+        <button class="btn" onclick="nextQuestion()">Siguiente Nivel ➡️</button>
+    </div>
+
+    <!-- Pantalla de Misterio (Caja de Regalo) -->
+    <div class="card hidden" id="mysteryCard">
+        <div class="heart-icon">💚</div>
+        <h2>Has desbloqueado todos nuestros recuerdos 💚</h2>
+        <p class="message">Pero todavía queda una última sorpresa...</p>
+        
+        <div class="gift-container" onclick="openGift()">
+            <div class="gift-box" id="giftBox">🎁</div>
+        </div>
+        <p class="tap-hint">Toca la caja para abrirla ✨</p>
+    </div>
+
+    <!-- Pantalla Final: Premio Mayor -->
+    <div class="card hidden" id="finalCard">
+        <div class="heart-icon">🏆</div>
+        <h2>Premio mayor desbloqueado</h2>
+        <div class="surprise-icon">🧸</div>
+        <h3>Un peluche sorpresa</h3>
+        <p class="final-msg">"No ganaste un juego, desbloqueaste momentos que forman nuestra historia. Gracias por guardar cada recuerdo conmigo. Esta última sorpresa es para ti 💚"</p>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
