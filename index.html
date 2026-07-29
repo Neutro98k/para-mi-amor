@@ -7,16 +7,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="card">
-        <div class="heart-icon">💖</div>
-        <h1>¡Hola, mi amor! 🥰</h1>
-        <p class="message">Tengo un mensaje súper especial guardado solo para ti...</p>
-        <button id="loveBtn">¡Tócame para ver la sorpresa! ✨</button>
-        <div id="hiddenMessage" class="hidden">
-            <p>❤️ <strong>Eres la persona más maravillosa del mundo.</strong> Gracias por hacerme tan feliz todos los días. Te amo muchísimo. 💕✨</p>
+    <div class="card" id="quizCard">
+        <div class="heart-icon" id="icon">💖</div>
+        <h1 id="questionTitle">¿Lista para responder unas preguntas? 🙈</h1>
+        <p id="questionText" class="message">Responde con la verdad...</p>
+        
+        <div id="optionsContainer" class="options">
+            <button class="btn" onclick="nextQuestion(1)">¡Estoy lista! ✨</button>
+        </div>
+
+        <div id="finalMessage" class="hidden">
+            <h2>¡Sabía que responderías así! 🥰</h2>
+            <p>Eres la persona más especial del mundo. Gracias por sacarme siempre una sonrisa. ¡Te amo muchísimo! ❤️✨</p>
         </div>
     </div>
     <script src="script.js"></script>
 </body>
 </html>
-
